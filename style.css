@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(230deg,#3e0585,
+             #900fbf, #cd235d);
+}
+
+main {
+    margin-top: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.h1container{
+    text-align: center;
+    padding-bottom: 8px;
+    box-shadow: 5px 5px 50px 5px black;
+    border-radius: 0 0 1rem 1rem;
+}
+h1 {
+    font-family: arial;
+    font-weight: 900;
+    font-size: 45px;
+    text-shadow:
+        0 0 1em#cd235d,
+        0 0 0.5em #cd235d;
+    color: white;
+
+}
+
+.container {
+    width: 460px;
+    height: 460px;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-between;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.box {
+    background-color: #40084e;
+    height: 150px;
+    width: 150px;
+    border-radius: 8%;
+    border: none;
+    color: white;
+    font-size: 70px;
+    font-family: sans-serif;
+    font-weight: 400;
+    text-shadow:
+        0 0 0.5em #2f73fb,
+        0 0 0.2em #2f73fb;
+
+}
+
+.containerforresetbtn {
+    display: flex;
+    gap: 3rem;
+    margin-top: 40px;
+}
+
+.reset {
+    background-color: #280331;
+    padding: 15px;
+    font-size: 15px;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-weight: 700;
+    text-shadow:
+        0 0 1em blue,
+        0 0 0.2em blue;
+
+}
+
+.playagain {
+    background-color: #280331;
+    padding: 15px;
+    font-size: 15px;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-weight: 700;
+    text-shadow:
+        0 0 1em blue,
+        0 0 0.2em blue;
+}
+
+.wins {
+    
+    color: white;
+    font-size: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-shadow:
+        0 0 1em blue,
+        0 0 0.2em blue;
+}
+
+/* To show winner  */
+.hide {
+    display: none;
+}
